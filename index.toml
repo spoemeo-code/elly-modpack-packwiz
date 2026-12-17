@@ -554,8 +554,8 @@ hash = "828d89788e3afcbdb42bff8900e2042cc76bad80bb63956c7a2a9f7f98831f54"
 metafile = true
 
 [[files]]
-file = "mods/elly-npc-skins-2026.12.17.1.jar"
-hash = "4988df6774c7c3e107e21ae1f8de38dbb57d5391d3c13867f84df3210c1b5aec"
+file = "mods/elly-npc-skins-2026.12.17.2.jar"
+hash = "12381592961ea07e3a7db61defc93055fe3e6a72d165186f2ef126b88aa5ccbc"
 
 [[files]]
 file = "mods/elly_dialog-0.1.37.jar"
