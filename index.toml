@@ -562,8 +562,8 @@ file = "mods/elly_dialog-0.1.37.jar"
 hash = "cbd5d4cc95d51ee50c2879936afa7163641d55342d97671a41eec314579ac433"
 
 [[files]]
-file = "mods/elly_holdem-0.1.9.jar"
-hash = "dffb4185d5cdb43273c72b47dd8dc61b1ced7bc6d2d3d6cf8f82eb5279e8dd7d"
+file = "mods/elly_holdem-0.1.10.jar"
+hash = "f7e58be4425983dd5664bcaa15fb2ffcf0dcd04a6a0b7f477beffe8a6dcab0ea"
 
 [[files]]
 file = "mods/elly_ko_fix-1.0.2.jar"
